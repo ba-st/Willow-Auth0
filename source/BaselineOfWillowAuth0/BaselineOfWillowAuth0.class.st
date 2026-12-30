@@ -34,22 +34,22 @@ BaselineOfWillowAuth0 >> projectClass [
 BaselineOfWillowAuth0 >> setUpDependencies: spec [
 
   spec
-    baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v16' ];
+    baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v17' ];
     project: 'Willow-Deployment' copyFrom: 'Willow' with: [ spec loads: 'Deployment' ];
     project: 'Willow-SUnit' copyFrom: 'Willow' with: [ spec loads: 'Dependent-SUnit-Extensions' ];
     project: 'Willow-Tools' copyFrom: 'Willow' with: [ spec loads: 'Tools' ].
 
   spec
     baseline: 'JSONWebToken'
-    with: [ spec repository: 'github://ba-st-dependencies/JSONWebToken:v3' ];
+    with: [ spec repository: 'github://ba-st-dependencies/JSONWebToken:v4' ];
     project: 'JSONWebToken-Deployment' copyFrom: 'JSONWebToken' with: [ spec loads: 'Core' ].
 
   spec
-    baseline: 'Launchpad' with: [ spec repository: 'github://ba-st/Launchpad:v8' ];
+    baseline: 'Launchpad' with: [ spec repository: 'github://ba-st/Launchpad:v9' ];
     project: 'Launchpad-Deployment' copyFrom: 'Launchpad' with: [ spec loads: 'Deployment' ].
 
   spec
-    baseline: 'Hyperspace' with: [ spec repository: 'github://ba-st/Hyperspace:v8' ];
+    baseline: 'Hyperspace' with: [ spec repository: 'github://ba-st/Hyperspace:v9' ];
     project: 'Hyperspace-SUnit'
     copyFrom: 'Hyperspace'
     with: [ spec loads: 'Dependent-SUnit-Extensions' ]
